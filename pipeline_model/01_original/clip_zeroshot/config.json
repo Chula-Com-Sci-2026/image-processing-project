@@ -1,0 +1,40 @@
+{
+  "dataset": "01_original",
+  "model": "clip_zeroshot",
+  "kind": "clip",
+  "file": "model.pt",
+  "arch": {
+    "clip_id": "openai/clip-vit-base-patch32",
+    "templates": [
+      "a photo of {}, a type of food."
+    ]
+  },
+  "classes": [
+    "baby_back_ribs",
+    "bibimbap",
+    "chicken_wings",
+    "edamame",
+    "guacamole",
+    "miso_soup",
+    "mussels",
+    "nachos",
+    "paella",
+    "prime_rib"
+  ],
+  "preprocessing": {
+    "pad_to_square_fill": [
+      124,
+      116,
+      104
+    ],
+    "img_size": 224,
+    "normalize": "clip",
+    "classical_features": null
+  },
+  "seed": 42,
+  "run_mode": "full",
+  "torch": "2.15.0",
+  "val_macro_f1": 0.9669417170726431,
+  "test_macro_f1": 0.9547464947301533,
+  "saved_at": "2026-11-13 22:10:44"
+}

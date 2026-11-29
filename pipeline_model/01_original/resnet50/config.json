@@ -1,0 +1,37 @@
+{
+  "dataset": "01_original",
+  "model": "resnet50",
+  "kind": "resnet50",
+  "file": "model.pt",
+  "arch": {
+    "unfreeze": "all"
+  },
+  "classes": [
+    "baby_back_ribs",
+    "bibimbap",
+    "chicken_wings",
+    "edamame",
+    "guacamole",
+    "miso_soup",
+    "mussels",
+    "nachos",
+    "paella",
+    "prime_rib"
+  ],
+  "preprocessing": {
+    "pad_to_square_fill": [
+      124,
+      116,
+      104
+    ],
+    "img_size": 224,
+    "normalize": "imagenet",
+    "classical_features": null
+  },
+  "seed": 42,
+  "run_mode": "full",
+  "torch": "2.15.0",
+  "val_macro_f1": 0.9529783308895012,
+  "test_macro_f1": 0.951008574647896,
+  "saved_at": "2026-11-14 03:23:20"
+}

@@ -1,0 +1,39 @@
+{
+  "dataset": "01_original",
+  "model": "svm",
+  "kind": "sklearn",
+  "file": "model.joblib",
+  "arch": {
+    "features": "handcrafted",
+    "C": 10.0,
+    "gamma_mult": 1.0
+  },
+  "classes": [
+    "baby_back_ribs",
+    "bibimbap",
+    "chicken_wings",
+    "edamame",
+    "guacamole",
+    "miso_soup",
+    "mussels",
+    "nachos",
+    "paella",
+    "prime_rib"
+  ],
+  "preprocessing": {
+    "pad_to_square_fill": [
+      124,
+      116,
+      104
+    ],
+    "img_size": 224,
+    "normalize": "imagenet",
+    "classical_features": "handcrafted"
+  },
+  "seed": 42,
+  "run_mode": "full",
+  "torch": "2.15.0",
+  "val_macro_f1": 0.5027880761694886,
+  "test_macro_f1": 0.4948845962932709,
+  "saved_at": "2026-11-13 22:31:18"
+}
